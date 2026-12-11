@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Heena Shaikh 👋
 
-<!--
-**heenayusufshaikh/heenayusufshaikh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ✨ Data Analyst | Learning at CIIT Training Institute, Pune
 
-Here are some ideas to get you started:
+I am currently doing a **Data Analyst Bootcamp** - Full Day Course with Pro Mentor at CIIT.
+I love turning raw data into clear stories and decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills I'm Learning
+- Python | SQL | Excel | Power BI
+- Data Cleaning & Data Analysis
+- HTML | CSS | JavaScript
+
+### 📂 My Projects
+- **employee-management** - Employee data management system
+- **my-portfolio** - My personal portfolio website
+- **To-Do-List** - Daily task manager app
+- **Calculator** - Simple calculator project
+
+### 🌱 Currently Learning
+- Data Analysis with Python & SQL
+- Dashboard making in Power BI
+
+### 📫 Connect With Me
+- GitHub: heenayusufshaikh
+
+> "Data tells a story, I am learning to tell it."
